@@ -1,4 +1,4 @@
-<h1 align="center">Hello, World! 😊 I'm <a href="https://www.nhannc.com/">Freddy</a></h1>
+<h1 align="center">Hello, World! 😊 I'm Freddy</h1>
 <h3 align="center">
 Intermediate Full-stack Software Development Engineer<br/>
 Apprentice Cybersecurity Engineer<br/>
